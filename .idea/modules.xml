@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Cadastro-e-exce-es-em-Java-main/Cadastro-e-exce-es-em-Java-main.iml" filepath="$PROJECT_DIR$/Cadastro-e-exce-es-em-Java-main/Cadastro-e-exce-es-em-Java-main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Candidatura/Candidatura.iml" filepath="$PROJECT_DIR$/Candidatura/Candidatura.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ColectionFrameworkAPI/ColectionFrameworkAPI.iml" filepath="$PROJECT_DIR$/ColectionFrameworkAPI/ColectionFrameworkAPI.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ContaBanco/ContaBanco.iml" filepath="$PROJECT_DIR$/ContaBanco/ContaBanco.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DesafioControleFluxo/DesafioControleFluxo.iml" filepath="$PROJECT_DIR$/DesafioControleFluxo/DesafioControleFluxo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Estruturas_Condicionais_Java/Estruturas_Condicionais_Java.iml" filepath="$PROJECT_DIR$/Estruturas_Condicionais_Java/Estruturas_Condicionais_Java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Excecoes e tratamentos em java/Excecoes e tratamentos em java.iml" filepath="$PROJECT_DIR$/Excecoes e tratamentos em java/Excecoes e tratamentos em java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Excecoes em java/Excecoes em java.iml" filepath="$PROJECT_DIR$/Excecoes em java/Excecoes em java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Exercicio/Exercicio.iml" filepath="$PROJECT_DIR$/Exercicio/Exercicio.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ExerciciosHeranca/ExerciciosHeranca.iml" filepath="$PROJECT_DIR$/ExerciciosHeranca/ExerciciosHeranca.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Musica_chamada_e_internet/Musica_chamada_e_internet.iml" filepath="$PROJECT_DIR$/Musica_chamada_e_internet/Musica_chamada_e_internet.iml" />
+      <module fileurl="file://$PROJECT_DIR$/POO2.0/POO2.0.iml" filepath="$PROJECT_DIR$/POO2.0/POO2.0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Poo/Poo.iml" filepath="$PROJECT_DIR$/Poo/Poo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/dio-trilha-java-basico.iml" filepath="$PROJECT_DIR$/.idea/dio-trilha-java-basico.iml" />
+      <module fileurl="file://$PROJECT_DIR$/herencapoliformismo/herencapoliformismo.iml" filepath="$PROJECT_DIR$/herencapoliformismo/herencapoliformismo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/interface/interface.iml" filepath="$PROJECT_DIR$/interface/interface.iml" />
+      <module fileurl="file://$PROJECT_DIR$/interfacesfuncionais/interfacesfuncionais.iml" filepath="$PROJECT_DIR$/interfacesfuncionais/interfacesfuncionais.iml" />
+      <module fileurl="file://$PROJECT_DIR$/keywords/keywords.iml" filepath="$PROJECT_DIR$/keywords/keywords.iml" />
+    </modules>
+  </component>
+</project>
